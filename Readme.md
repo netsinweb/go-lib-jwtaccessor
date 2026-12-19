@@ -13,6 +13,10 @@
 go get github.com/netsinweb/go-lib-jwtaccessor@v0.1.0
 ~~~
 
+## Config
+
+- ApiSecret string `json:"ApiSecret"` ex)"api-secret-phrase"
+
 ## Example
 
 ### ミドルウェア設定
